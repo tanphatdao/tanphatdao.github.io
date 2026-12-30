@@ -232,6 +232,52 @@ nav_order: 5
   <section class="td-impact-section td-awards" id="awards-media">
     <h2>Awards &amp; Media</h2>
     <p>Scientific recognition and public communication.</p>
+    <div class="td-impact-group" id="awards-recognition">
+      <h3>Selected Awards, Scholarships &amp; Recognition</h3>
+      <p>Selected milestones in scientific research, international scholarship, innovation and student mentorship.</p>
+      <div class="td-impact-gallery">
+        <article class="td-impact-item">
+          <div class="td-impact-image">
+            <img src="{{ '/assets/img/research-impact/awards/shinhan-international-scholarship-2025.webp' | relative_url }}" alt="Shinhan International Scholarship — recognition and event documentation" width="1672" height="941" loading="lazy" decoding="async">
+          </div>
+          <div class="td-impact-copy">
+            <h4>Shinhan International Scholarship</h4>
+            <p class="td-impact-meta">13 November 2025 · South Korea · Scholarship</p>
+            <p>Awarded a research scholarship through the Shinhan Global CSR Project, with scholarship recipients from Vietnam, Cambodia, Kazakhstan and Uzbekistan.</p>
+          </div>
+        </article>
+        <article class="td-impact-item">
+          <div class="td-impact-image">
+            <img src="{{ '/assets/img/research-impact/awards/golden-globe-top-20-2025.webp' | relative_url }}" alt="Golden Globe Science &amp; Technology Award — Top 20 Selection — recognition and event documentation" width="1672" height="941" loading="lazy" decoding="async">
+          </div>
+          <div class="td-impact-copy">
+            <h4>Golden Globe Science &amp; Technology Award — Top 20 Selection</h4>
+            <p class="td-impact-meta">2025 · Vietnam · National research recognition</p>
+            <p>Selected among the Top 20 candidates for the 2025 Golden Globe Science &amp; Technology Award (Giải thưởng Khoa học Công nghệ Quả Cầu Vàng), as documented in the official Top 20 announcement.</p>
+          </div>
+        </article>
+        <article class="td-impact-item">
+          <div class="td-impact-image">
+            <img src="{{ '/assets/img/research-impact/awards/outstanding-young-scientist-2024.webp' | relative_url }}" alt="Outstanding Young Vietnamese Scientist — recognition and event documentation" width="1672" height="941" loading="lazy" decoding="async">
+          </div>
+          <div class="td-impact-copy">
+            <h4>Outstanding Young Vietnamese Scientist</h4>
+            <p class="td-impact-meta">2024 · South Korea · Research award</p>
+            <p>Recognized by the Association of Vietnamese Scientists and Experts in Korea (ACVYS) through its 2024 Outstanding Young Vietnamese Scientist award program.</p>
+          </div>
+        </article>
+        <article class="td-impact-item">
+          <div class="td-impact-image">
+            <img src="{{ '/assets/img/research-impact/awards/science-innovation-and-mentoring-2020-2022.webp' | relative_url }}" alt="Science, Innovation &amp; Student Mentoring — recognition and event documentation" width="1672" height="941" loading="lazy" decoding="async">
+          </div>
+          <div class="td-impact-copy">
+            <h4>Science, Innovation &amp; Student Mentoring</h4>
+            <p class="td-impact-meta">2020–2022 · Vietnam · Competition and mentoring highlights</p>
+            <p>Selected milestones include the third prize in a startup idea contest (2020), guidance of students who received the second prize in a startup idea contest (2021), and a first-prize result in a post-harvest processing technology competition (2022).</p>
+          </div>
+        </article>
+      </div>
+    </div>
     <div class="td-impact-group">
       <h3>Media Coverage</h3>
       <article class="td-impact-media">
@@ -239,7 +285,6 @@ nav_order: 5
         <p>An interview on scientific research and building international research relationships.</p>
         <a href="https://giaoduc.net.vn/nha-khoa-hoc-tre-dao-tan-phat-nckh-giup-toi-xay-dung-cac-moi-quan-he-quoc-te-post245560.gd">Read the interview (Vietnamese)</a>
       </article>
-      <!-- Add verified award titles, issuing organizations, dates and photographs here when available. -->
     </div>
   </section>
 </div>

@@ -1,76 +1,31 @@
 
 {
   "name": "Tan Phat Dao - Jekyll Academic Website",
-
   "build": {
     "dockerfile": "Dockerfile"
   },
-
   "features": {
     "ghcr.io/rocker-org/devcontainer-features/apt-packages:1": {
       "packages": "build-essential,imagemagick,inotify-tools,jupyter-nbconvert,procps,ruby-full,zlib1g-dev"
     },
-
     "ghcr.io/devcontainers/features/node:1": {
       "version": "22"
     },
-
     "ghcr.io/devcontainers/features/github-cli:1": {},
-
     "ghcr.io/devcontainers-extra/features/prettier:1.0.2": {}
   },
-
   "postCreateCommand": "if [ -f package-lock.json ]; then npm ci; elif [ -f package.json ]; then npm install; fi",
-
   "postAttachCommand": "./bin/entry_point.sh",
-
   "customizations": {
     "vscode": {
-      "extensions": [
-        "esbenp.prettier-vscode",
-        "sissel.shopify-liquid",
-        "yzhang.markdown-all-in-one",
-        "redhat.vscode-yaml",
-        "Shopify.ruby-lsp",
-        "ecmel.vscode-html-css",
-        "eamodio.gitlens",
-        "ms-python.python"
-      ],
-
+      "extensions": ["esbenp.prettier-vscode", "sissel.shopify-liquid", "yzhang.markdown-all-in-one", "redhat.vscode-yaml", "eamodio.gitlens"],
       "settings": {
         "editor.defaultFormatter": "esbenp.prettier-vscode",
         "prettier.configPath": ".prettierrc",
-        "editor.formatOnSave": true,
-        "files.insertFinalNewline": true,
-        "files.trimTrailingWhitespace": true,
-
-        "[markdown]": {
-          "editor.defaultFormatter": "esbenp.prettier-vscode"
-        },
-
-        "[css]": {
-          "editor.defaultFormatter": "esbenp.prettier-vscode"
-        },
-
-        "[html]": {
-          "editor.defaultFormatter": "esbenp.prettier-vscode"
-        },
-
-        "[json]": {
-          "editor.defaultFormatter": "esbenp.prettier-vscode"
-        }
+        "editor.formatOnSave": true
       }
     }
   },
-
   "forwardPorts": [4000],
-
-  "portsAttributes": {
-    "4000": {
-      "label": "Tan Phat Dao - Academic Website",
-      "onAutoForward": "notify"
-    }
-  },
-
   "remoteUser": "vscode"
 }

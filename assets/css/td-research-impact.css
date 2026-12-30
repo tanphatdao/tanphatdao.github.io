@@ -1,24 +1,19 @@
-/* Research Impact & Engagement — original layout, subtle color accents. */
 .td-impact {
   --impact-border: var(--global-divider-color, #d8e0e8);
   --impact-bg: var(--global-bg-color, #fff);
   --impact-text: var(--global-text-color, #243044);
-  --impact-accent: #19846d;
   color: var(--impact-text);
 }
 
 .td-impact .td-transfer {
   --impact-accent: #19846d;
 }
-
 .td-impact .td-talks {
   --impact-accent: #8656ba;
 }
-
 .td-impact .td-collaboration {
   --impact-accent: #3279b2;
 }
-
 .td-impact .td-awards {
   --impact-accent: #bd831b;
 }
@@ -45,23 +40,18 @@
   border-left: 4px solid var(--impact-accent);
   border-radius: 9px;
   text-decoration: none;
-  transition:
-    box-shadow 160ms,
-    transform 160ms;
+  transition: box-shadow 160ms ease, transform 160ms ease;
 }
-
 .td-impact .td-impact-card strong {
   display: block;
   font-size: 1.08rem;
 }
-
 .td-impact .td-impact-card span {
   display: block;
   font-size: 0.85rem;
   line-height: 1.5;
   margin-top: 0.25rem;
 }
-
 .td-impact .td-impact-card:hover,
 .td-impact .td-impact-card:focus-visible {
   color: inherit;
@@ -114,7 +104,6 @@
 .td-impact .td-impact-single {
   grid-template-columns: minmax(0, 1fr);
 }
-
 .td-impact .td-impact-item {
   display: flex;
   flex-direction: column;
@@ -131,7 +120,6 @@
   line-height: 0;
   cursor: zoom-in;
 }
-
 .td-impact .td-impact-image img {
   display: block;
   width: 100%;
@@ -144,7 +132,6 @@
   padding: 1rem;
   border-top: 1px solid var(--impact-border);
 }
-
 .td-impact .td-impact-copy h4,
 .td-impact .td-impact-media h4 {
   font-size: 1.05rem;
@@ -159,12 +146,10 @@
   line-height: 1.55;
   margin: 0 0 0.6rem;
 }
-
 .td-impact .td-impact-copy .td-impact-meta {
   font-size: 0.8rem;
   font-weight: 600;
 }
-
 .td-impact .td-impact-copy .td-impact-detail {
   font-size: 0.8rem;
   margin: 0;
@@ -179,43 +164,6 @@
   border-radius: 8px;
 }
 
-/* Color only: no new frames, gradients, shadows, or layout changes. */
-.td-impact #technology-transfer > .td-impact-group:nth-of-type(1) {
-  --impact-accent: #19846d;
-}
-
-.td-impact #technology-transfer > .td-impact-group:nth-of-type(2) {
-  --impact-accent: #3279b2;
-}
-
-.td-impact #technology-transfer > .td-impact-group:nth-of-type(3) {
-  --impact-accent: #bd831b;
-}
-
-.td-impact .td-impact-card {
-  background: color-mix(in srgb, var(--impact-accent) 5%, var(--impact-bg));
-}
-
-.td-impact .td-impact-card strong,
-.td-impact .td-impact-section > h2,
-.td-impact .td-impact-group > h3 {
-  color: color-mix(in srgb, var(--impact-accent) 75%, var(--impact-text));
-}
-
-.td-impact .td-impact-year {
-  background: color-mix(in srgb, var(--impact-accent) 9%, var(--impact-bg));
-  border-color: color-mix(in srgb, var(--impact-accent) 25%, var(--impact-border));
-  color: color-mix(in srgb, var(--impact-accent) 65%, var(--impact-text));
-}
-
-.td-impact .td-impact-copy .td-impact-meta {
-  color: color-mix(in srgb, var(--impact-accent) 65%, var(--impact-text));
-}
-
-.td-impact .td-impact-copy .td-impact-detail {
-  border-top-color: color-mix(in srgb, var(--impact-accent) 20%, var(--impact-border));
-}
-
 @media (max-width: 650px) {
   .td-impact .td-impact-nav,
   .td-impact .td-impact-gallery {
@@ -227,7 +175,6 @@
   .td-impact .td-impact-card {
     transition: none;
   }
-
   .td-impact .td-impact-card:hover,
   .td-impact .td-impact-card:focus-visible {
     transform: none;

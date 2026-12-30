@@ -2,6 +2,7 @@
   --impact-border: var(--global-divider-color, #d8e0e8);
   --impact-bg: var(--global-bg-color, #fff);
   --impact-text: var(--global-text-color, #243044);
+  --impact-accent: #19846d;
   color: var(--impact-text);
 }
 
@@ -35,6 +36,7 @@
   min-width: 0;
   padding: 1.05rem 1.1rem;
   background: var(--impact-bg);
+  background: color-mix(in srgb, var(--impact-accent) 4%, var(--impact-bg));
   color: inherit;
   border: 1px solid var(--impact-border);
   border-left: 4px solid var(--impact-accent);
@@ -45,6 +47,7 @@
 .td-impact .td-impact-card strong {
   display: block;
   font-size: 1.08rem;
+  color: color-mix(in srgb, var(--impact-accent) 65%, var(--impact-text));
 }
 .td-impact .td-impact-card span {
   display: block;
@@ -72,6 +75,7 @@
   font-size: 1.65rem;
   margin: 0 0 0.8rem;
   line-height: 1.3;
+  color: color-mix(in srgb, var(--impact-accent) 65%, var(--impact-text));
 }
 
 .td-impact .td-impact-group {
@@ -82,6 +86,7 @@
   font-size: 1.22rem;
   margin: 0 0 0.6rem;
   line-height: 1.45;
+  color: color-mix(in srgb, var(--impact-accent) 55%, var(--impact-text));
 }
 
 .td-impact .td-impact-year {
@@ -92,6 +97,9 @@
   font-weight: 500;
   vertical-align: middle;
   white-space: nowrap;
+  background: color-mix(in srgb, var(--impact-accent) 8%, var(--impact-bg));
+  border-color: color-mix(in srgb, var(--impact-accent) 22%, var(--impact-border));
+  color: color-mix(in srgb, var(--impact-accent) 60%, var(--impact-text));
 }
 
 .td-impact .td-impact-gallery {
@@ -149,11 +157,13 @@
 .td-impact .td-impact-copy .td-impact-meta {
   font-size: 0.8rem;
   font-weight: 600;
+  color: color-mix(in srgb, var(--impact-accent) 60%, var(--impact-text));
 }
 .td-impact .td-impact-copy .td-impact-detail {
   font-size: 0.8rem;
   margin: 0;
   border-top: 1px solid var(--impact-border);
+  border-top-color: color-mix(in srgb, var(--impact-accent) 18%, var(--impact-border));
   padding-top: 0.55rem;
 }
 

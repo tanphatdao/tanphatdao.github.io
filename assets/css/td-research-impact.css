@@ -42,7 +42,9 @@
   border-left: 4px solid var(--impact-accent);
   border-radius: 9px;
   text-decoration: none;
-  transition: box-shadow 160ms ease, transform 160ms ease;
+  transition:
+    box-shadow 160ms ease,
+    transform 160ms ease;
 }
 .td-impact .td-impact-card strong {
   display: block;
